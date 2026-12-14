@@ -11,9 +11,9 @@ microservice-chart: &microservice-chart
     httpGet:
       path: /actuator/health/liveness
       port: 8080
-    initialDelaySeconds: 90
-    failureThreshold: 6
-    periodSeconds: 10
+    initialDelaySeconds: 240
+    failureThreshold: 10
+    periodSeconds: 20
   readinessProbe:
     handlerType: httpGet
     httpGet:
